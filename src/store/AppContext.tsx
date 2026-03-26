@@ -1,4 +1,4 @@
-import React, { createContext, useReducer, ReactNode, useCallback } from 'react';
+import React, { createContext, useReducer, ReactNode } from 'react';
 import { User, Course, Progress, LessonProgress } from '../types';
 
 export interface AppState {

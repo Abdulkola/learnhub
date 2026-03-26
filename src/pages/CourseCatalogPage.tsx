@@ -1,11 +1,10 @@
 import { useState } from 'react';
-import { useCourses, useProgress, useAuth } from '../hooks';
+import { useCourses, useProgress } from '../hooks';
 import { CourseCard } from '../components';
 import './CoursesPage.css';
 
 export const CourseCatalogPage: React.FC = () => {
   const { courses, isLoading, enrollCourse, isEnrolled } = useCourses();
-  const { user } = useAuth();
   const [selectedLevel, setSelectedLevel] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
 

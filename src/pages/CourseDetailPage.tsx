@@ -1,13 +1,12 @@
 import { useParams, Link } from 'react-router-dom';
-import { useCourses, useProgress, useAuth } from '../hooks';
-import { courseUtils, progressUtils } from '../utils';
+import { useCourses, useProgress } from '../hooks';
+import { courseUtils } from '../utils';
 import './CourseDetailPage.css';
 
 export const CourseDetailPage: React.FC = () => {
   const { courseId } = useParams<{ courseId: string }>();
   const { courses, enrollCourse, isEnrolled } = useCourses();
   const { progressPercentage, isLessonCompleted } = useProgress(courseId || '');
-  const { user } = useAuth();
 
   const course = courses.find((c) => c.id === courseId);
   const lessons = courseId ? courseUtils.getCourseLessons(courseId) : [];

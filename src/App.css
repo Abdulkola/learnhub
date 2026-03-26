@@ -83,7 +83,7 @@ button {
 }
 
 button:hover {
-  border-color #645cdb;
+  border-color: #645cdb;
 }
 
 button:focus,

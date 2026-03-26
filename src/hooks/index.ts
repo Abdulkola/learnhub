@@ -13,7 +13,7 @@ export const useAuth = () => {
   const { state, dispatch } = useAppContext();
 
   const login = useCallback(
-    (email: string, password: string) => {
+    (email: string, _password: string) => {
       // Simulated authentication - in real app, this would call an API
       dispatch({ type: 'SET_LOADING', payload: true });
 
@@ -36,7 +36,7 @@ export const useAuth = () => {
   }, [dispatch]);
 
   const signup = useCallback(
-    (email: string, name: string, password: string) => {
+    (email: string, name: string, _password: string) => {
       dispatch({ type: 'SET_LOADING', payload: true });
 
       setTimeout(() => {

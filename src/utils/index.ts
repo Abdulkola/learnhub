@@ -14,7 +14,7 @@ const STORAGE_KEY = 'elearning_auth';
 
 export const authUtils = {
   // Simulate API call for login
-  async login(email: string, password: string) {
+  async login(email: string, _password: string) {
     // In real app: return fetch('/api/login', { method: 'POST', body: JSON.stringify(...) })
     return new Promise((resolve) => {
       setTimeout(() => {
@@ -32,7 +32,7 @@ export const authUtils = {
   },
 
   // Simulate API call for signup
-  async signup(email: string, name: string, password: string) {
+  async signup(email: string, name: string, _password: string) {
     // In real app: return fetch('/api/signup', { method: 'POST', body: JSON.stringify(...) })
     return new Promise((resolve) => {
       setTimeout(() => {
